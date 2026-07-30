@@ -53,7 +53,21 @@ SUGGESTION_PLUGIN.translationsFi = {
     description: "Ehdotettu muutos: *",
     explanation: "Lisätietoa tai perusteluja ehdotukselle:",
     organization:"Ehdottajan organisaatio:",
-    submit: "Lähetä muutosehdotus"
+    submit: "Lähetä muutosehdotus",
+    issue: {
+      typeheading: "Käsitteen tyyppi",
+      type: "Muutos olemassa olevaan käsitteeseen",
+      otherlangs: "Muunkieliset termit",
+      state: "Tila",
+      working: "Käsittelyssä",
+      proposal: "Ehdotettu muutos",
+      rational: "Lisätietoa tai perusteluja ehdotukselle",
+      organisation: "Ehdottajan organisaatio",
+      labels: {
+        change: "muutos",
+        geographic: "maantieteellinen",
+      }
+    }
   },
   common: {
     required: "* Kenttä on pakollinen",

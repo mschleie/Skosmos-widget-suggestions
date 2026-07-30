@@ -53,7 +53,21 @@ SUGGESTION_PLUGIN.translationsFr = {
     description: "Modifications suggérées: *",
     explanation: "Informations complémentaires ou justification de la suggestion:",
     organization:"Organisation (auteur de la suggestion):",
-    submit: "Envoyer la suggestion"
+    submit: "Envoyer la suggestion",
+    issue: {
+      typeheading: "Type de proposition",
+      type: "Modification d'un terme existant",
+      otherlangs: "Terme dans d'autres langues",
+      state: "État",
+      working: "En cours de traitement",
+      proposal: "Modification proposée",
+      rational: "Informations complémentaires ou justifications relatives à la proposition",
+      organisation: "Organisation/Demandeur",
+      labels: {
+        change: "Modification",
+        geographic: "Géographique",
+      }
+    }
   },
   common: {
     required: "* Ce champ est obligatoire",

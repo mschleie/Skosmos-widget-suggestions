@@ -53,7 +53,21 @@ SUGGESTION_PLUGIN.translationsDe = {
     description: "Vorgeschlagene Änderungen: *",
     explanation: "Weitere Informationen oder Begründung für den Vorschlag:",
     organization:"Organisation (Absender des Vorschlags):",
-    submit: "Vorschlag senden"
+    submit: "Vorschlag senden",
+    issue: {
+      typeheading: "Vorschlagsart",
+      type: "Änderung eines bestehenden Begriffs",
+      otherlangs: "Begriff in anderen Sprachen",
+      state: "Zustand",
+      working: "In Bearbeitung",
+      proposal: "Vorgeschlagene Änderung",
+      rational: "Weitere Informationen oder Begründungen zum Vorschlag",
+      organisation: "Organisation/Antragsteller",
+      labels: {
+        change: "Änderung",
+        geographic: "Geografisch",
+      }
+    }
   },
   common: {
     required: "* Dieses Feld ist ein Pflichtfeld",

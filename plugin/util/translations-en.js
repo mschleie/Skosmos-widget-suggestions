@@ -53,7 +53,21 @@ SUGGESTION_PLUGIN.translationsEn = {
     description: "Suggested changes to be made: *",
     explanation: "Additional information or reasoning for the suggestion:",
     organization:"Organization (sender of the suggestion):",
-    submit: "Send the suggestion"
+    submit: "Send the suggestion",
+    issue: {
+      typeheading: "Type of proposal",
+      type: "Amendment to an existing term",
+      otherlangs: "Term in other languages",
+      state: "State",
+      working: "In progress",
+      proposal: "Proposed amendment",
+      rational: "Further information or reasons for the proposal",
+      organisation: "Organisation/Applicant",
+      labels: {
+        change: "Amendment",
+        geographic: "Geographically",
+      }
+    }
   },
   common: {
     required: "* The field is required",

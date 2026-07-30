@@ -17,13 +17,13 @@ SUGGESTION_PLUGIN.suggestionChangeFormComponent = {
 
       // Only include fields that have some input data
       const fields = [
-        ['**Käsitteen tyyppi**', 'Muutos olemassa olevaan käsitteeseen'],
+        [`**${this.$t('change.issue.typeheading')}**`, this.$t('change.issue.type')],
         ['**prefLabel**', `[${this.prefLabels[0].label}](${this.uri})`],
-        ['**Muunkieliset termit**', this.prefLabels.slice(1).map(x => `${x.label} (${x.lang})`).join('; ')],
-        ['**Tila**', 'Käsittelyssä'],
-        hasText(this.description) && ['**Ehdotettu muutos**', this.description],
-        hasText(this.explanation) && ['**Lisätietoa tai perusteluja ehdotukselle**', this.explanation],
-        hasText(this.organization) && ['**Ehdottajan organisaatio**', this.organization]
+        [`**${this.$t('change.issue.otherlangs')}**`, this.prefLabels.slice(1).map(x => `${x.label} (${x.lang})`).join('; ')],
+        [`**${this.$t('change.issue.state')}**`, this.$t('change.issue.working')],
+        hasText(this.description) && [`**${this.$t('change.issue.proposal')}**`, this.description],
+        hasText(this.explanation) && [`**${this.$t('change.issue.rational')}**`, this.explanation],
+        hasText(this.organization) && [`**${this.$t('change.issue.organisation')}**`, this.organization]
       ].filter(Boolean)
 
       return fields.map(([title, value]) => `${title}\n\n${value}`).join('\n\n')
@@ -48,9 +48,9 @@ SUGGESTION_PLUGIN.suggestionChangeFormComponent = {
         return null
       } else {
         // Add labels to GitHub issue
-        const labels = ['muutos']
+        const labels = [this.$t('change.issue.labels.change')]
         if (this.vocab === 'yso-paikat') {
-          labels.push('maantieteellinen')
+          labels.push(this.$t('change.issue.labels.geographic'))
         } else if (this.vocab === 'slm') {
           labels.push('SLM')
         }
