@@ -19,10 +19,17 @@ SUGGESTION_PLUGIN.createVueApp = function (params) {
       <template v-if="pageType === 'concept'">
         <suggestion-change></suggestion-change>
       </template>
+    `
+    /* We dont use the possibility to add new concepts
+    template: `
+      <template v-if="pageType === 'concept'">
+        <suggestion-change></suggestion-change>
+      </template>
       <template v-if="pageType === 'vocab-home' || pageType === 'concept'">
         <suggestion-new></suggestion-new>
       </template>
     `
+    */
   })
 
   // Register components
