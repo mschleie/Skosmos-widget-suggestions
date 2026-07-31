@@ -21,6 +21,8 @@
     "util/translations-fi.js",
     "util/translations-se.js",
     "util/translations-sv.js",
+    "util/translations-de.js",
+    "util/translations-fr.js",
     "util/translations.js",
     "vue-app.js"
   ],
