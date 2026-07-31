@@ -3,4 +3,6 @@ SUGGESTION_PLUGIN.translations = {
   sv: SUGGESTION_PLUGIN.translationsSv,
   en: SUGGESTION_PLUGIN.translationsEn,
   se: SUGGESTION_PLUGIN.translationsSe,
+  de: SUGGESTION_PLUGIN.translationsDe,
+  fr: SUGGESTION_PLUGIN.translationsFr,
 }

@@ -53,7 +53,21 @@ SUGGESTION_PLUGIN.translationsSv = {
     description: "Förslag till ändring: *",
     explanation: "Tilläggsuppgifter eller motiveringar för förslaget:",
     organization:"Förslagsställarens organisation:",
-    submit: "Skicka förslaget"
+    submit: "Skicka förslaget",
+    issue: {
+      typeheading: "Begreppstyp",
+      type: "En förändring av ett befintligt begrepp",
+      otherlangs: "Termer på andra språk",
+      state: "Rum",
+      working: "Under behandling",
+      proposal: "Föreslagen ändring",
+      rational: "Ytterligare information eller motiveringar till förslaget",
+      organisation: "Den som lämnat förslaget organisation",
+      labels: {
+        change: "ändring",
+        geographic: "geografisk",
+      }
+    }
   },
   common: {
     required: "* Fältet är obligatoriskt",
