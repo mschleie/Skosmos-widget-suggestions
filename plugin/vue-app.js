@@ -33,20 +33,22 @@ SUGGESTION_PLUGIN.createVueApp = function (params) {
   })
 
   // Register components
-  vueApp.component('suggestion-new', this.suggestionNewComponent)
+  // We out-comment all components not used by dadk instance (we only want to use change not create new)
+  //
+  // vueApp.component('suggestion-new', this.suggestionNewComponent)
   vueApp.component('suggestion-change', this.suggestionChangeComponent)
-  vueApp.component('suggestion-new-form', this.suggestionNewFormComponent)
+  // vueApp.component('suggestion-new-form', this.suggestionNewFormComponent)
   vueApp.component('suggestion-change-form', this.suggestionChangeFormComponent)
   vueApp.component('message-failure', this.messageFailureComponent)
   vueApp.component('message-success', this.messageSuccessComponent)
   vueApp.component('draggable-dialog', this.draggableDialogComponent)
   vueApp.component('basic-input', this.basicInputComponent)
-  vueApp.component('exact-match-input', this.exactMatchInputComponent)
-  vueApp.component('group-input', this.groupInputComponent)
-  vueApp.component('term-input', this.termInputComponent)
-  vueApp.component('relation-input', this.relationInputComponent)
-  vueApp.component('chip-list', this.chipListComponent)
-  vueApp.component('clear-input', this.clearInputComponent)
+  // vueApp.component('exact-match-input', this.exactMatchInputComponent)
+  // vueApp.component('group-input', this.groupInputComponent)
+  // vueApp.component('term-input', this.termInputComponent)
+  // vueApp.component('relation-input', this.relationInputComponent)
+  // vueApp.component('chip-list', this.chipListComponent)
+  // vueApp.component('clear-input', this.clearInputComponent)
   vueApp.component('submit-button', this.submitButtonComponent)
 
   // Register custom directives
