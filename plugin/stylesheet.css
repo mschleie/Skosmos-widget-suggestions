@@ -1,7 +1,26 @@
+/** This would be the official SLUB Font -> check if its legal to use
+ *  The font files are copied from a local SLUB machine, where it is installed.
+**/
+@font-face {
+  font-family: 'Vista Sans';
+  font-style: normal;
+  font-weight: 400;
+  src: local(''),
+    url('../../resource/fonts/ttf/VistaSansBook.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Vista Sans';
+  font-style: normal;
+  font-weight: 700;
+  src: local(''),
+    url('../../resource/fonts/ttf/VistaSansBold.ttf') format('truetype');
+}
+
 :root {
-  --suggestion-dark-color: #002855;
-  --suggestion-secondary-dark-color: #5d7999;
-  --suggestion-medium-color: #1980b3;
+  --suggestion-dark-color: #990000; /* #002855; */
+  --suggestion-secondary-dark-color: #0d4b58; /* #5d7999; */
+  --suggestion-medium-color: #116677; /* #1980b3; */
   --suggestion-secondary-medium-color: #b8c9db;
   --suggestion-light-color: #dfe5ed;
   --suggestion-secondary-light-color: #f2f5f7;
@@ -10,12 +29,12 @@
   --suggestion-white-color: #ffffff;
 
   --suggestion-font-size: 1em; /* same as the browser default font size, often 16px */
-  --suggestion-font-family: 'Public Sans', sans-serif;
-  --suggestion-font-family-heading: 'EB Garamond', serif;
+  --suggestion-font-family: 'Vista Sans', sans-serif; /* 'Public Sans', sans-serif; */
+  --suggestion-font-family-heading: 'Vista Sans', sans-serif; /* 'EB Garamond', serif; */
 }
 
 #suggestions {
-  color: var(--suggestion-dark-color);
+  color: black; /*var(--suggestion-dark-color); */
   font-family: var(--suggestion-font-family);
   font-size: var(--suggestion-font-size);
 }
@@ -30,7 +49,7 @@
   margin-bottom: 0;
   border: none;
   font-size: 1.2rem;
-  color: var(--suggestion-medium-color);
+  color: #0d4b58; /*var(--suggestion-medium-color);*/
   font-weight: bold;
   font-family: var(--suggestion-font-family) !important;
 }
@@ -45,7 +64,7 @@
 }
 
 .suggestion-link.suggestion-button h2 {
-  color: var(--suggestion-dark-color);
+  color: #0d4b58; /* var(--suggestion-dark-color); */ 
 }
 
 .suggestion-link i {
@@ -54,7 +73,7 @@
   margin: auto 0;
   padding: 0;
   font-size: 1.2rem;
-  color: var(--suggestion-dark-color) !important;
+  color: #0d4b58; /*var(--suggestion-dark-color) !important;*/
 }
 
 .suggestion-dialog-overlay {
@@ -71,7 +90,7 @@
 }
 
 .suggestion-dialog-modal {
-  color: var(--suggestion-dark-color);
+  color: black; /*var(--suggestion-dark-color);*/
   background-color: var(--suggestion-white-color);
   position: fixed;
   transform: translate(-50%, -50%);
@@ -162,7 +181,7 @@
 
 #suggestion-form textarea {
   width: 100%;
-  color: var(--suggestion-dark-color);
+  color: black; /*var(--suggestion-dark-color);*/
   margin-bottom: 1rem;
   padding: 0.5rem;
   padding-right: 2rem;
@@ -195,7 +214,7 @@
 }
 
 #suggestion-subtitle {
-  color: var(--suggestion-dark-color);
+  color: black; /*var(--suggestion-dark-color);*/
   margin-bottom: 3rem;
 }
 
@@ -238,7 +257,7 @@ h3.suggestion-input-label a {
 .suggestion-input {
   border: none;
   background-color: var(--suggestion-light-color);
-  border-bottom: 1px solid var(--suggestion-dark-color);
+  border-bottom: 1px solid black /*var(--suggestion-dark-color)*/;
 }
 
 .suggestion-clear-input {
