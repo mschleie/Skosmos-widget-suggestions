@@ -65,8 +65,10 @@ SUGGESTION_PLUGIN.suggestionChangeFormComponent = {
         try {
           // Make call to proxy server to create GitHub issue
           const params = new URLSearchParams({ payload: JSON.stringify(dataBundle) })
-          const res = await fetch('plugins/suggestions/gh_prx.php?' + params.toString(), { method: 'POST', headers: { 'Access-Control-Allow-Origin': '*' } })
+          const res = await fetch('plugins/suggestions/gl_prx.php?' + params.toString(), { method: 'POST', headers: { 'Access-Control-Allow-Origin': '*' } })
+          console.log("Got Resource", res)
           const data = await res.json()
+          console.log("Got Resource Json", data)
           return data.url
         } catch (error) {
           console.log(error)
